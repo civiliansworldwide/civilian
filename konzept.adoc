@@ -355,7 +355,7 @@ Der Plan beginnt bewusst mit *einer einzigen Person in einer einzigen Stadt*. Je
 * Eine statische Seite kann aber *keine Unterschriften und Fotos speichern*. In Phase 0–1 laufen Fotos deshalb über einen Hashtag und werden von Hand gezählt. Ab Phase 2 kommt ein kleiner eigener Server dazu (etwa 5 € im Monat) mit Zähler und Karte, ohne Konten und ohne Tracking.
 * Am Text mitschreiben kann man ohne Konto in einem offenen CryptPad. *Jede Fassung bekommt ihr eigenes Pad:*
 .. Das neue Pad (etwa „Flugblatt 0.3“) startet mit dem Text der letzten Fassung und einem kurzen Hinweis, wie man mitschreibt.
-.. Die Webseite verlinkt immer nur das Pad der laufenden Fassung.
+.. Die Webseite verlinkt immer nur das Pad der laufenden Fassung. Dafür gibt es eine *feste Adresse*, `civiliansworldwide.github.io/civilian/mitschreiben/`, die auf das aktuelle Pad weiterleitet. Auf diese Adresse zeigen die QR-Codes auf Flugblatt, Pass und im Pad selbst. Gedruckte Zettel veralten so nie: Wer einen alten Zettel scannt, landet trotzdem in der neuesten Fassung.
 .. Ist eine Fassung fertig, wird ihr Pad eingefroren (nur noch lesbar) und archiviert. Gute Änderungen fließen als neue nummerierte Fassung ins Repo und in den nächsten Druck.
 .. Wird ein Pad mutwillig zerstört, geht höchstens eine Fassung verloren, und der Versionsverlauf von CryptPad stellt sie meist wieder her.
 

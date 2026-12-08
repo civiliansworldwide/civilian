@@ -31,7 +31,7 @@ Dieser Text gehört niemandem. Alles hier ist ein Entwurf. / _This text belongs 
 * *Übersetzungen verbessern / improve a translation:* Jede Sprache steht in einer Datei `i18n/<code>.json`. Alle Übersetzungen außer Deutsch sind Entwürfe. Korrekturen von Muttersprachlern sind das Wertvollste, was du beitragen kannst. / _Every language lives in one file, `i18n/<code>.json`. All translations except German are drafts; corrections by native speakers are the most valuable contribution._
 * *Neue Sprache / new language:* eine bestehende Datei kopieren, übersetzen, als Pull Request oder Issue schicken. / _copy an existing file, translate it, send it as a pull request or issue._
 * *Vorschlag auf GitHub / suggestion on GitHub:* über die Vorlage „Vorschlag zum Text“ unter _Issues_, für Gespräche unter _Discussions_. / _use the issue template "Suggestion for the text", or Discussions for conversations._
-* *Mitschreiben ohne Konto / write along without an account:* Link auf der Webseite. Jede Fassung des Flugblatts hat ihr eigenes Pad, ältere Pads sind eingefroren. / _Link on the website. Every version of the leaflet has its own pad; older pads are frozen._
+* *Mitschreiben ohne Konto / write along without an account:* https://civiliansworldwide.github.io/civilian/mitschreiben/ führt immer in das Pad der aktuellen Fassung, auch über die QR-Codes auf Flugblatt und Pass. Ältere Pads werden eingefroren. / _always leads to the pad of the current version, also via the QR codes on the leaflet and pass. Older pads are frozen._
 * *Kontakt / contact:* civilian6 [at] proton.me
 
 == Inhalt des Repos
@@ -46,7 +46,7 @@ Dieser Text gehört niemandem. Alles hier ist ein Entwurf. / _This text belongs 
 | link:pamphlet.adoc[pamphlet.adoc] | Text des Flugblatts (Fassung 0.2)
 | `druck/pamphlet-a4.html` | Flugblatt: A4 quer = 2× A5 zum Durchschneiden
 | `druck/zivilistenpass.html` | Zivilpass: A4, gefaltet zu einem Heft mit 8 Seiten A7
-| `druck/qr.sh <URL>` | erzeugt den QR-Code `druck/qr.svg`
+| `druck/qr.sh <URL>` | erzeugt den QR-Code `druck/qr.svg` (zeigt auf die feste Adresse `/mitschreiben/`; bei einem neuen Pad nur `PAD_URL` in `tools/build_site.py` ändern)
 | `tools/reisewarnungen.py` | gleicht die Wege mit den Reisewarnungen des Auswärtigen Amts ab und erzeugt `lage-aa.adoc`
 | link:civilian.adoc[civilian.adoc] | der Ausgangstext („deep night thought“)
 |===

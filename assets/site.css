@@ -16,6 +16,8 @@ html:is([lang=ar], [lang=fa], [lang=ur]) body { font-size: 19.5px; line-height: 
 main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 nav, h2, footer, .btn, .draft, .langs, .steps li::before { font-family: system-ui, "DejaVu Sans", "Noto Sans", sans-serif; }
 .langs { font-size: .8rem; line-height: 1.9; color: var(--soft); }
+.langs summary { cursor: pointer; width: max-content; }
+.langs nav { margin-top: .3rem; }
 .langs a, .langs span { margin-inline-end: .55rem; white-space: nowrap; }
 .langs a { color: var(--soft); }
 .langs [aria-current] { color: var(--ink); font-weight: 700; }
@@ -55,6 +57,13 @@ a { color: var(--accent); }
 .btn { display: inline-block; padding: .55rem .9rem; border: 1.5px solid var(--ink); color: var(--ink);
   text-decoration: none; font-size: .9rem; }
 .btn:hover { background: var(--ink); color: var(--paper); }
+button.btn { background: none; cursor: pointer; font-family: system-ui, "DejaVu Sans", "Noto Sans", sans-serif; }
+.btn.main { background: var(--ink); color: var(--paper); font-weight: 700; }
+.act { margin: 0 0 2.2rem; padding: 1rem 1.1rem; border: 2px solid var(--accent); border-radius: 4px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.act p { margin: 0 0 .8rem; }
+.via { font: .8rem system-ui, sans-serif; color: var(--soft); margin: .6rem 0 0; }
+.via a { color: var(--soft); }
 .tag { font-family: system-ui, sans-serif; font-weight: 700; unicode-bidi: isolate; direction: ltr; }
 footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--soft); }
 /* Startseite */

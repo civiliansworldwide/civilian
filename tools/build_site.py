@@ -12,11 +12,15 @@ Texte nie in den erzeugten HTML-Dateien ändern, sondern in i18n/<lang>.json.
 """
 import html
 import json
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://civiliansworldwide.github.io/civilian/"
 PAD_URL = "https://cryptpad.fr/pad/#/2/pad/edit/dpYSIwxTYHUNQyZxAy48ZEzO/"  # Pad Flugblatt 0.3 (Konto civilian-pads), angelegt 08.12.2026
+# Feste Adresse für QR-Codes: leitet immer auf das Pad der laufenden Fassung weiter.
+# Neues Pad = nur PAD_URL ändern und neu bauen; gedruckte QR-Codes bleiben gültig.
+MIT_URL = BASE_URL + "mitschreiben/"
 CONTACT = "civilian6 [at] proton.me"
 GITHUB = "https://github.com/civiliansworldwide/civilian"
 
@@ -70,6 +74,7 @@ def head(lang, dir_, title, desc, css, alternates, canonical):
 
 
 def langbar(langs, current, prefix):
+    """Zusammengeklappt: oben steht nur die eigene Sprache, die Botschaft kommt zuerst."""
     out = []
     for c in ORDER:
         n = e(langs[c]["name"])
@@ -77,7 +82,22 @@ def langbar(langs, current, prefix):
             out.append(f'<span aria-current="page" lang="{c}">{n}</span>')
         else:
             out.append(f'<a href="{prefix}{c}/" lang="{c}" hreflang="{c}">{n}</a>')
-    return '<nav class="langs" aria-label="Languages">' + " ".join(out) + "</nav>"
+    cur = langs[current]
+    return (f'<details class="langs"><summary>{e(cur["name"])} · {e(cur["languages"])} ({len(ORDER)})</summary>'
+            '<nav aria-label="Languages">' + " ".join(out) + "</nav></details>")
+
+
+def share(d, code):
+    """Weitersagen: Teilen-Menü des Handys, sonst WhatsApp, Telegram, E-Mail. Reine Links, kein Tracking."""
+    url = f"{BASE_URL}{code}/"
+    msg = f'{d["charter"][0]} {d["tag"]}'
+    q = lambda t: quote(t, safe="")
+    links = (f'<a href="https://wa.me/?text={q(msg + " " + url)}">WhatsApp</a> · '
+             f'<a href="https://t.me/share/url?url={q(url)}&amp;text={q(msg)}">Telegram</a> · '
+             f'<a href="mailto:?subject={q(d["title"])}&amp;body={q(msg + chr(10) + chr(10) + url)}">E-Mail</a>')
+    return (f'<button type="button" class="btn share" hidden data-text="{e(msg)}" data-url="{e(url)}">'
+            f'{e(d["btn_share"])}</button>'), f'<p class="via" dir="ltr">{links}</p>'
+
 
 
 def page(langs, code):
@@ -99,6 +119,7 @@ def page(langs, code):
   <div class="btns">{btns}</div>
   <p class="note">{e(p['note'])}</p>
 """
+    sbtn, slinks = share(d, code)
     more = "".join(f'<a class="btn" href="{h}">{e(t)}</a>' for h, t in MORE.get(code, []))
     return head(code, d["dir"], f'{d["title"]} – Civilian', d["claim"], "../assets/site.css",
                 ORDER, f"{BASE_URL}{code}/") + f"""<body>
@@ -108,6 +129,12 @@ def page(langs, code):
   <div class="mark" aria-hidden="true">{e(d['word'])}</div>
   <h1>{e(d['title'])}</h1>
   <p class="sub">{e(d['sub'])}</p>
+
+  <div class="act">
+    <p>{fill(d['steps'][0])}</p>
+    <div class="btns"><a class="btn main" href="../mitschreiben/">{e(d['btn_pad'])}</a>{sbtn}</div>
+    {slinks}
+  </div>
 
 {intro}
 
@@ -131,7 +158,8 @@ def page(langs, code):
 {pr}
   <h2>{e(d['h_write'])}</h2>
   <p>{e(d['write'])}</p>
-  <div class="btns"><a class="btn" href="{PAD_URL}">{e(d['btn_pad'])}</a>{more}</div>
+  <div class="btns"><a class="btn main" href="../mitschreiben/">{e(d['btn_pad'])}</a>{sbtn}{more}</div>
+  {slinks}
 
 
   <footer>
@@ -139,6 +167,39 @@ def page(langs, code):
     <p>{e(d['privacy'])}</p>
   </footer>
 </main>
+<script>
+  // Teilen-Menü des Geräts, falls vorhanden. Nichts wird gezählt oder gespeichert.
+  if (navigator.share) document.querySelectorAll(".share").forEach(b => {{
+    b.hidden = false;
+    b.addEventListener("click", () => navigator.share({{text: b.dataset.text, url: b.dataset.url}}).catch(() => {{}}));
+  }});
+</script>
+</body>
+</html>
+"""
+
+
+def redirect():
+    """mitschreiben/: feste Adresse für QR-Codes, leitet auf das aktuelle Pad weiter."""
+    u = e(PAD_URL)
+    return f"""<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mitschreiben – Civilian</title>
+<meta http-equiv="refresh" content="0; url={u}">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">ZIVIL · CIVILIAN</div>
+  <p>Einen Moment, gleich bist du im Text und kannst mitschreiben. Ohne Konto, ohne Namen.<br>
+  <span lang="en"><i>One moment, you are being taken to the text. No account, no name.</i></span></p>
+  <p><a class="btn main" href="{u}">Weiter / Continue</a></p>
+</main>
+<script>location.replace({json.dumps(PAD_URL)});</script>
 </body>
 </html>
 """
@@ -200,6 +261,8 @@ html:is([lang=ar], [lang=fa], [lang=ur]) body { font-size: 19.5px; line-height: 
 main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 nav, h2, footer, .btn, .draft, .langs, .steps li::before { font-family: system-ui, "DejaVu Sans", "Noto Sans", sans-serif; }
 .langs { font-size: .8rem; line-height: 1.9; color: var(--soft); }
+.langs summary { cursor: pointer; width: max-content; }
+.langs nav { margin-top: .3rem; }
 .langs a, .langs span { margin-inline-end: .55rem; white-space: nowrap; }
 .langs a { color: var(--soft); }
 .langs [aria-current] { color: var(--ink); font-weight: 700; }
@@ -239,6 +302,13 @@ a { color: var(--accent); }
 .btn { display: inline-block; padding: .55rem .9rem; border: 1.5px solid var(--ink); color: var(--ink);
   text-decoration: none; font-size: .9rem; }
 .btn:hover { background: var(--ink); color: var(--paper); }
+button.btn { background: none; cursor: pointer; font-family: system-ui, "DejaVu Sans", "Noto Sans", sans-serif; }
+.btn.main { background: var(--ink); color: var(--paper); font-weight: 700; }
+.act { margin: 0 0 2.2rem; padding: 1rem 1.1rem; border: 2px solid var(--accent); border-radius: 4px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.act p { margin: 0 0 .8rem; }
+.via { font: .8rem system-ui, sans-serif; color: var(--soft); margin: .6rem 0 0; }
+.via a { color: var(--soft); }
 .tag { font-family: system-ui, sans-serif; font-weight: 700; unicode-bidi: isolate; direction: ltr; }
 footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--soft); }
 /* Startseite */
@@ -273,6 +343,8 @@ def main():
         (ROOT / c).mkdir(exist_ok=True)
         (ROOT / c / "index.html").write_text(page(langs, c), encoding="utf-8")
     (ROOT / "index.html").write_text(start(langs), encoding="utf-8")
+    (ROOT / "mitschreiben").mkdir(exist_ok=True)
+    (ROOT / "mitschreiben" / "index.html").write_text(redirect(), encoding="utf-8")
     print(f"{len(ORDER)} Sprachseiten + Startseite erzeugt")
 
 
