@@ -1,0 +1,44 @@
+name: Vorschlag zum Text / Suggestion for the text
+description: Eine Änderung am Flugblatt, an der Charta, an der Webseite oder an einer Übersetzung vorschlagen. / Suggest a change to the leaflet, the charter, the website or a translation.
+title: "Vorschlag: "
+labels: ["vorschlag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Dieser Text gehört niemandem. Gute Vorschläge fließen in die nächste Fassung.
+        Grundregel: nichts gegen jemanden, keine Seite.
+        _Thank you! This text belongs to no one. Good suggestions go into the next version. Ground rule: nothing against anyone, no side._
+  - type: dropdown
+    id: wo
+    attributes:
+      label: Wo? / Where?
+      options:
+        - Flugblatt / leaflet
+        - Charta / charter
+        - Webseite / website
+        - Übersetzung / translation
+        - Zivilpass / civilian pass
+        - Konzept / concept
+        - Anderes / other
+    validations:
+      required: true
+  - type: input
+    id: sprache
+    attributes:
+      label: Sprache / Language
+      placeholder: "de, en, uk, ar …"
+  - type: textarea
+    id: vorher
+    attributes:
+      label: Jetziger Text (falls es um eine Stelle geht) / Current text
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Dein Vorschlag / Your suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Warum? (optional) / Why? (optional)

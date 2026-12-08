@@ -4,7 +4,7 @@
 // Quelltext des Flugblatts. Druckvorlage: druck/pamphlet-a4.html
 // Jede gedruckte Fassung bekommt eine Nummer, damit man sieht, wie der Text wächst.
 
-Fassung 0.2 · 26.11.2026
+Fassung 0.3 · 08.12.2026
 
 == Und vielleicht reicht das.
 

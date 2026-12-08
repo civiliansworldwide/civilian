@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://civiliansworldwide.github.io/civilian/"
-PAD_URL = "https://cryptpad.fr/doc/#/2/doc/edit/30r0iYtAhwu1goUApkqiWXdv/"
+PAD_URL = "https://cryptpad.fr/pad/#/2/pad/edit/dpYSIwxTYHUNQyZxAy48ZEzO/"  # Pad Flugblatt 0.3 (Konto civilian-pads), angelegt 08.12.2026
 CONTACT = "civilian6 [at] proton.me"
 GITHUB = "https://github.com/civiliansworldwide/civilian"
 
@@ -34,7 +34,8 @@ PRINT = {
 }
 MORE = {
     "de": [(f"{GITHUB}/blob/main/konzept.adoc", "Konzept"),
-           (f"{GITHUB}/blob/main/route.adoc", "Pilgerwege: viele Wege, ein Tag")],
+           (f"{GITHUB}/blob/main/route.adoc", "Pilgerwege: viele Wege, ein Tag"),
+           (f"{GITHUB}/issues/new?template=vorschlag.yml", "Vorschlag auf GitHub (mit Konto)")],
 }
 
 e = html.escape

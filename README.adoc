@@ -30,6 +30,7 @@ Dieser Text gehört niemandem. Alles hier ist ein Entwurf. / _This text belongs 
 
 * *Übersetzungen verbessern / improve a translation:* Jede Sprache steht in einer Datei `i18n/<code>.json`. Alle Übersetzungen außer Deutsch sind Entwürfe. Korrekturen von Muttersprachlern sind das Wertvollste, was du beitragen kannst. / _Every language lives in one file, `i18n/<code>.json`. All translations except German are drafts; corrections by native speakers are the most valuable contribution._
 * *Neue Sprache / new language:* eine bestehende Datei kopieren, übersetzen, als Pull Request oder Issue schicken. / _copy an existing file, translate it, send it as a pull request or issue._
+* *Vorschlag auf GitHub / suggestion on GitHub:* über die Vorlage „Vorschlag zum Text“ unter _Issues_, für Gespräche unter _Discussions_. / _use the issue template "Suggestion for the text", or Discussions for conversations._
 * *Mitschreiben ohne Konto / write along without an account:* Link auf der Webseite. Jede Fassung des Flugblatts hat ihr eigenes Pad, ältere Pads sind eingefroren. / _Link on the website. Every version of the leaflet has its own pad; older pads are frozen._
 * *Kontakt / contact:* civilian6 [at] proton.me
 
