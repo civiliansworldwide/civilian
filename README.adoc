@@ -14,13 +14,13 @@ ____
 
 == Worum es geht
 
-Menschen auf allen Seiten geben sich als zivil zu erkennen: mit einem Glas Wasser im Fenster, mit dem Wort ZIVIL, mit der weißen Fahne, mit einer offenen Tür. Für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft. Keine Partei, kein Geld, kein Feind.
+Menschen auf allen Seiten geben sich als zivil zu erkennen: mit der weißen Fahne im Fenster, mit dem Wort ZIVIL, mit einer offenen Tür. Für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft. Keine Partei, kein Geld, kein Feind.
 
 _Wir sind zivil, und wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt._
 
 == What this is (English)
 
-Civilians on all sides make themselves visible: with a glass of water in the window, with the word CIVILIAN, with a white flag, with an open door. For people of every faith and of none, of every origin. No party, no money, no enemy.
+Civilians on all sides make themselves visible: with a white flag in the window, with the word CIVILIAN, with an open door. For people of every faith and of none, of every origin. No party, no money, no enemy.
 
 _We are civilians. We are the majority of humankind. Without us there is no war._
 
@@ -40,7 +40,7 @@ Dieser Text gehört niemandem. Alles hier ist ein Entwurf. / _This text belongs 
 |===
 | `i18n/*.json` | Texte der Webseite, eine Datei pro Sprache
 | `tools/build_site.py` | erzeugt daraus die Webseite: `python3 -I tools/build_site.py` (Startseite `index.html`, `<sprache>/index.html`, `assets/site.css`). Die erzeugten HTML-Dateien nie direkt ändern.
-| link:konzept.adoc[konzept.adoc] | das Konzept: Charta, Zeichen (Glas Wasser, das Wort), Stufen, Schutz, Vorbilder, Risiken, Umsetzungsplan
+| link:konzept.adoc[konzept.adoc] | das Konzept: Charta, Zeichen (weiße Fahne, weißes Taschentuch, das Wort), Stufen, Schutz, Vorbilder, Risiken, Umsetzungsplan
 | link:route.adoc[route.adoc] | Pilgerwege: viele gleichwertige Wege, ein gemeinsamer Tag (21. September), mit Lagebild der Krisenregionen
 | link:ansprache.adoc[ansprache.adoc] | wie man Menschen gewinnt (Schneeball statt Spam), mit Vorlagen
 | link:pamphlet.adoc[pamphlet.adoc] | Text des Flugblatts (Fassung 0.2)

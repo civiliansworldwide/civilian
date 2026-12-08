@@ -26,12 +26,12 @@
   "notsay": "Kami tidak mengatakan siapa yang benar, dan tidak mengatakan bahwa semua pihak sama bersalahnya. Kami tidak meminta siapa pun untuk tidak membela diri. Kami hanya mengatakan: anak-anak di kedua pihak merasakan ketakutan yang sama, dan orang-orang tanpa senjata tidak menginginkan perang ini.",
   "h_do": "Yang bisa kamu lakukan",
   "steps": [
-    "<strong>Diam-diam:</strong> letakkan segelas air di jendelamu. Atau bawalah kata {word} di selembar kertas. Semua orang memahaminya, dan tak seorang pun bisa melarangnya.",
-    "<strong>Terlihat:</strong> tulis kata itu dengan tangan di jendelamu atau dengan kapur di depan pintumu, mulai hari ini dan pada 21 September, Hari Perdamaian Internasional. Atau gantungkan kain putih di jendelamu: di sini bendera putih bukan berarti menyerah, melainkan: di sini tinggal orang-orang yang tidak berperang. Hanya di tempat yang aman.",
-    "<strong>Tunjukkan:</strong> potret kata itu dan bagikan dengan {tag}. Tanpa wajah, tanpa lokasi.",
-    "<strong>Jadilah pintu yang terbuka</strong> atau berjalanlah sebagian jalan: kedai teh, kafe, dapur, balai warga, atau rumah ibadah. Segelas air bagi yang lewat."
+    "<strong>Bendera putih:</strong> gantungkan kain putih di jendelamu. Di sini itu bukan berarti menyerah, melainkan: di sini tinggal orang-orang yang tidak berperang. Atau tulis kata {word} di jendelamu atau dengan kapur di depan pintumu, mulai hari ini dan pada 21 September, Hari Perdamaian Internasional. Hanya di tempat yang aman.",
+    "<strong>Diam-diam:</strong> di tempat yang berbahaya, bawalah sapu tangan putih atau kata {word} di selembar kertas. Tak seorang pun bisa melarangnya.",
+    "<strong>Tunjukkan:</strong> potret bendera atau kata itu dan bagikan dengan {tag}. Tanpa wajah, tanpa lokasi.",
+    "<strong>Jadilah pintu yang terbuka</strong> atau berjalanlah sebagian jalan: kedai teh, kafe, dapur, balai warga, atau rumah ibadah. Sebuah kursi dan telinga yang mau mendengar bagi yang lewat."
   ],
-  "note": "Keamanan lebih dulu: kata di jendela atau di depan pintu menunjukkan di mana kamu tinggal. Di tempat yang berbahaya, simpan kata itu hanya untukmu sendiri, di selembar kertas dalam saku. Itu sama berartinya. Foto hanya katanya, tanpa wajah, dan matikan dulu lokasi kamera. Kain putih pun bisa disalahartikan sebagai menyerah atau berkhianat. Tak seorang pun boleh membahayakan diri demi tanda ini.",
+  "note": "Keamanan lebih dulu: bendera atau kata di jendela menunjukkan di mana kamu tinggal. Di tempat yang berbahaya, simpan tanda itu hanya untukmu sendiri, di saku. Itu sama berartinya. Bendera putih pun bisa disalahartikan sebagai menyerah atau berkhianat. Foto hanya tandanya, tanpa wajah, dan matikan dulu lokasi kamera. Tak seorang pun boleh membahayakan diri demi tanda ini.",
   "h_write": "Teks ini bukan milik siapa pun",
   "write": "Semua yang ada di sini adalah draf. Coret yang mengganggumu dan tambahkan yang kurang. Versi berikutnya akan memuat kata-katamu.",
   "btn_pad": "Menulis bersama (tanpa akun)",

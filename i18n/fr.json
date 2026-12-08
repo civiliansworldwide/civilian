@@ -26,12 +26,12 @@
   "notsay": "Nous ne disons pas qui a raison, ni que tous sont également coupables. Nous ne demandons à personne de ne pas se défendre. Nous disons seulement : les enfants des deux côtés ont la même peur, et les gens sans armes n’ont pas voulu cette guerre.",
   "h_do": "Ce que tu peux faire",
   "steps": [
-    "<strong>En silence :</strong> pose un verre d’eau à ta fenêtre. Ou garde le mot {word} sur un papier. Tout le monde le comprend, et personne ne peut l’interdire.",
-    "<strong>Visiblement :</strong> écris le mot à la main à ta fenêtre ou à la craie devant ta porte, dès aujourd’hui et le 21 septembre, Journée internationale de la paix. Ou suspends un tissu blanc à ta fenêtre : ici, le drapeau blanc ne veut pas dire se rendre, mais : ici vivent des gens qui ne se battent pas. Seulement là où c’est sûr.",
-    "<strong>Montre-le :</strong> photographie le mot et partage-le avec {tag}. Sans visage, sans lieu.",
-    "<strong>Sois une porte ouverte</strong> ou marche un bout du chemin : un salon de thé, un café, une cuisine, une salle de quartier ou un lieu de prière. Un verre d’eau pour ceux qui passent."
+    "<strong>Le drapeau blanc :</strong> suspends un tissu blanc à ta fenêtre. Ici, il ne veut pas dire se rendre, mais : ici vivent des gens qui ne se battent pas. Ou écris le mot {word} à ta fenêtre ou à la craie devant ta porte. Dès aujourd’hui et le 21 septembre, Journée internationale de la paix. Seulement là où c’est sûr.",
+    "<strong>En silence :</strong> là où c’est dangereux, garde sur toi un mouchoir blanc ou le mot {word} sur un papier. Personne ne peut l’interdire.",
+    "<strong>Montre-le :</strong> photographie le drapeau ou le mot et partage-le avec {tag}. Sans visage, sans lieu.",
+    "<strong>Sois une porte ouverte</strong> ou marche un bout du chemin : un salon de thé, un café, une cuisine, une salle de quartier ou un lieu de prière. Une chaise et une oreille attentive pour ceux qui passent."
   ],
-  "note": "La sécurité d’abord : un mot à ta fenêtre ou devant ta porte montre où tu habites. Là où c’est dangereux, garde le mot sur toi, sur un papier dans ta poche. Cela compte tout autant. Des photos du mot seulement, sans visage, et désactive d’abord la localisation de l’appareil. Un tissu blanc aussi peut être pris pour une reddition ou une trahison. Personne ne doit se mettre en danger pour ce signe.",
+  "note": "La sécurité d’abord : un drapeau ou un mot à ta fenêtre montre où tu habites. Là où c’est dangereux, garde le signe sur toi, dans ta poche. Cela compte tout autant. Un drapeau blanc aussi peut être pris pour une reddition ou une trahison. Des photos du signe seulement, sans visage, et désactive d’abord la localisation de l’appareil. Personne ne doit se mettre en danger pour ce signe.",
   "h_write": "Ce texte n’appartient à personne",
   "write": "Tout ici est un brouillon. Barre ce qui te dérange et ajoute ce qui manque. La prochaine version contiendra tes mots.",
   "btn_pad": "Écrire avec nous (sans compte)",

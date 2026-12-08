@@ -26,12 +26,12 @@
   "notsay": "Non diciamo chi ha ragione, né che tutti siano ugualmente colpevoli. Non chiediamo a nessuno di non difendersi. Diciamo solo: i bambini di entrambe le parti hanno la stessa paura, e le persone senza armi non hanno voluto questa guerra.",
   "h_do": "Cosa puoi fare",
   "steps": [
-    "<strong>In silenzio:</strong> metti un bicchiere d’acqua alla finestra. Oppure porta con te la parola {word} su un foglio. Tutti lo capiscono, e nessuno può vietarlo.",
-    "<strong>In vista:</strong> scrivi la parola a mano alla finestra o col gesso davanti alla porta, già oggi e il 21 settembre, Giornata internazionale della pace. Oppure appendi un panno bianco alla finestra: qui la bandiera bianca non vuol dire arrendersi, ma: qui vivono persone che non combattono. Solo dove è sicuro.",
-    "<strong>Mostralo:</strong> fotografa la parola e condividila con {tag}. Senza volto, senza luogo.",
-    "<strong>Sii una porta aperta</strong> o cammina un tratto: una sala da tè, un caffè, una cucina, una sala di quartiere o un luogo di preghiera. Un bicchiere d’acqua per chi passa."
+    "<strong>La bandiera bianca:</strong> appendi un panno bianco alla finestra. Qui non vuol dire arrendersi, ma: qui vivono persone che non combattono. Oppure scrivi la parola {word} alla finestra o col gesso davanti alla porta. Già oggi e il 21 settembre, Giornata internazionale della pace. Solo dove è sicuro.",
+    "<strong>In silenzio:</strong> dove è pericoloso, porta con te un fazzoletto bianco o la parola {word} su un foglio. Nessuno può vietarlo.",
+    "<strong>Mostralo:</strong> fotografa la bandiera o la parola e condividila con {tag}. Senza volto, senza luogo.",
+    "<strong>Sii una porta aperta</strong> o cammina un tratto: una sala da tè, un caffè, una cucina, una sala di quartiere o un luogo di preghiera. Una sedia e un orecchio attento per chi passa."
   ],
-  "note": "Prima di tutto la sicurezza: una parola alla finestra o davanti alla porta mostra dove abiti. Dove è pericoloso, tieni la parola solo con te, su un foglio in tasca. Conta allo stesso modo. Foto solo della parola, senza volto, e prima disattiva la posizione della fotocamera. Anche un panno bianco può essere frainteso come resa o tradimento. Nessuno deve mettersi in pericolo per questo segno.",
+  "note": "Prima di tutto la sicurezza: una bandiera o una parola alla finestra mostra dove abiti. Dove è pericoloso, tieni il segno solo con te, in tasca. Conta allo stesso modo. Anche una bandiera bianca può essere fraintesa come resa o tradimento. Foto solo del segno, senza volto, e prima disattiva la posizione della fotocamera. Nessuno deve mettersi in pericolo per questo segno.",
   "h_write": "Questo testo non è di nessuno",
   "write": "Tutto qui è una bozza. Cancella ciò che ti disturba e aggiungi ciò che manca. La prossima versione conterrà le tue parole.",
   "btn_pad": "Scrivi con noi (senza account)",

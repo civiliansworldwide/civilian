@@ -20,7 +20,7 @@
   .sheet { width: 297mm; height: 210mm; display: flex; }
   .a5 {
     width: 148.5mm; height: 210mm;
-    padding: 9mm 11mm 7mm;
+    padding: 7.5mm 11mm 6mm;
     display: flex; flex-direction: column;
     position: relative;
   }
@@ -30,7 +30,7 @@
   h1 + .sub { font-size: 13pt; font-style: italic; margin: 1mm 0 4mm; }
   h2 {
     font: 700 8.5pt "DejaVu Sans", sans-serif; text-transform: uppercase; letter-spacing: .08em;
-    margin: 3.2mm 0 1.5mm; padding-bottom: .6mm; border-bottom: .3mm solid #111;
+    margin: 2.7mm 0 1.4mm; padding-bottom: .6mm; border-bottom: .3mm solid #111;
   }
   p, li { font-size: 9.5pt; line-height: 1.31; margin: 0 0 1.3mm; }
   ol, ul { margin: 0; padding-left: 4.5mm; }
@@ -38,7 +38,7 @@
   ol li::marker { font-weight: 700; }
   .foot {
     margin-top: auto; display: flex; gap: 4mm; align-items: center;
-    border-top: .3mm solid #111; padding-top: 3mm;
+    border-top: .3mm solid #111; padding-top: 2.4mm;
   }
   .foot img { width: 30mm; height: 30mm; flex: none; }
   .foot .cta p { margin-bottom: 1mm; }
@@ -48,10 +48,11 @@
   .quote span { font: 7pt "DejaVu Sans", sans-serif; font-style: normal; color: #666; }
   .notsay { font-size: 8.6pt; font-style: italic; margin-top: 1.5mm; color: #333; }
   .claim { font-size: 8pt; font-style: italic; color: #333; }
-  .mark { position: absolute; top: 8.5mm; right: 11mm; padding: .4mm 2.4mm; border: .5mm solid #111;
+  .mark { position: absolute; top: 7mm; right: 11mm; padding: .4mm 2.4mm; border: .5mm solid #111;
     font: 700 11pt "DejaVu Sans", sans-serif; letter-spacing: .22em; transform: rotate(-2deg); }
-  .foot .cta .lead { font-size: 10.4pt; margin-bottom: 1.2mm; }
-  .impressum { font: 6pt "DejaVu Sans", sans-serif; color: #777; margin-top: 1.5mm; }
+  .foot .cta .lead { font-size: 10pt; margin-bottom: 1.2mm; }
+  .impressum { font: 6pt "DejaVu Sans", sans-serif; color: #777; margin-top: 1mm; display: flex; align-items: flex-end; gap: 1.5mm; }
+  .impressum .fill { flex: 1; height: 5mm; border-bottom: .25mm solid #999; }
   @media screen {
     body { background: #888; padding: 10mm; }
     .sheet { background: #fff; box-shadow: 0 2mm 8mm rgba(0,0,0,.4); margin: 0 auto; }
@@ -86,22 +87,22 @@
 
     <h2>Was du tun kannst</h2>
     <ul>
-      <li><strong>Still:</strong> ein Glas Wasser ins Fenster. Oder das Wort ZIVIL als Zettel in der Tasche.</li>
-      <li><strong>Sichtbar:</strong> das Wort ins Fenster oder mit Kreide vor die Tür. Oder die weiße Fahne aus dem Fenster: Hier wohnen Menschen, die nicht kämpfen. Nur, wo es sicher ist.</li>
-      <li><strong>Zeig es:</strong> ein Foto vom Wort mit #IchBinZivil. Ohne Gesicht, ohne Ort.</li>
-      <li><strong>Sei eine offene Tür:</strong> Teestube, Café, Küche, Gemeindehaus oder Gebetshaus. Ein Glas Wasser für die, die vorbeikommen.</li>
+      <li><strong>Die weiße Fahne:</strong> ein weißes Tuch aus dem Fenster. Sie heißt: Hier wohnen Menschen, die nicht kämpfen. Oder ZIVIL ins Fenster oder mit Kreide vor die Tür. Nur, wo es sicher ist.</li>
+      <li><strong>Still:</strong> Wo das gefährlich ist, ein weißes Taschentuch oder das Wort ZIVIL als Zettel in der Tasche.</li>
+      <li><strong>Zeig es:</strong> ein Foto von Fahne oder Wort mit #IchBinZivil. Ohne Gesicht, ohne Ort.</li>
+      <li><strong>Sei eine offene Tür:</strong> ein Stuhl und ein offenes Ohr für die, die vorbeikommen.</li>
     </ul>
 
     <div class="foot">
       <img src="qr.svg" alt="QR-Code">
       <div class="cta">
         <p class="lead"><strong>Dieser Text gehört nicht mir. Schreib mit:</strong> scannen und lostippen, ohne Konto, ohne Namen. Deine Worte kommen in die nächste Fassung.</p>
-        <p><strong>Gib ihn weiter:</strong> Reich diesen Zettel weiter, wenn du ihn gelesen hast. Oder schick ein Foto davon, der Code geht auch vom Bildschirm.</p>
+        <p><strong>Gib ihn weiter:</strong> Reich den Zettel weiter oder schick ein Foto davon, der Code geht auch vom Bildschirm.</p>
         <p class="url"></p>
         <p class="claim">Für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft. Keine Partei, kein Geld, kein Feind.</p>
       </div>
     </div>
-    <div class="impressum">V.i.S.d.P.: [Name, Anschrift eintragen]</div>
+    <div class="impressum"><span>V.i.S.d.P. (Name, Anschrift, von Hand):</span><span class="fill"></span></div>
   </section>
 </template>
 

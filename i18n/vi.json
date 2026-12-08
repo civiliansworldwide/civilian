@@ -26,12 +26,12 @@
   "notsay": "Chúng tôi không nói ai đúng ai sai, cũng không nói mọi bên đều có lỗi như nhau. Chúng tôi không đòi ai từ bỏ quyền tự vệ. Chúng tôi chỉ nói: trẻ em ở cả hai phía đều mang cùng một nỗi sợ, và những người không có vũ khí đã không muốn cuộc chiến này.",
   "h_do": "Bạn có thể làm gì",
   "steps": [
-    "<strong>Lặng lẽ:</strong> đặt một cốc nước bên cửa sổ. Hoặc mang chữ {word} theo mình trên một mảnh giấy. Ai cũng hiểu, và không ai có thể cấm.",
-    "<strong>Công khai:</strong> viết chữ ấy bằng tay lên cửa sổ hoặc bằng phấn trước cửa nhà, ngay từ hôm nay và vào ngày 21 tháng 9, Ngày Quốc tế Hòa bình. Hoặc treo một tấm vải trắng ngoài cửa sổ: ở đây cờ trắng không có nghĩa là đầu hàng, mà là: nơi này có những người không chiến đấu. Chỉ ở nơi an toàn.",
-    "<strong>Cho mọi người thấy:</strong> chụp ảnh chữ ấy và chia sẻ với {tag}. Không mặt, không địa điểm.",
-    "<strong>Hãy là một cánh cửa rộng mở</strong> hoặc đi một đoạn đường: quán trà, quán cà phê, gian bếp, nhà văn hóa hay nơi thờ tự. Một cốc nước cho người qua đường."
+    "<strong>Cờ trắng:</strong> treo một tấm vải trắng ngoài cửa sổ. Ở đây nó không có nghĩa là đầu hàng, mà là: nơi này có những người không chiến đấu. Hoặc viết chữ {word} lên cửa sổ hay bằng phấn trước cửa nhà, ngay từ hôm nay và vào ngày 21 tháng 9, Ngày Quốc tế Hòa bình. Chỉ ở nơi an toàn.",
+    "<strong>Lặng lẽ:</strong> ở nơi điều đó nguy hiểm, hãy mang theo một chiếc khăn tay trắng hoặc chữ {word} trên một mảnh giấy. Không ai có thể cấm.",
+    "<strong>Cho mọi người thấy:</strong> chụp ảnh lá cờ hoặc chữ ấy và chia sẻ với {tag}. Không mặt, không địa điểm.",
+    "<strong>Hãy là một cánh cửa rộng mở</strong> hoặc đi một đoạn đường: quán trà, quán cà phê, gian bếp, nhà văn hóa hay nơi thờ tự. Một chiếc ghế và một đôi tai lắng nghe cho người qua đường."
   ],
-  "note": "An toàn trước hết: chữ trên cửa sổ hay trước cửa nhà cho biết bạn sống ở đâu. Ở nơi điều đó nguy hiểm, hãy chỉ giữ chữ ấy bên mình, trên một mảnh giấy trong túi. Điều đó cũng có giá trị như vậy. Chỉ chụp chữ, không chụp mặt, và tắt định vị của máy ảnh trước. Một tấm vải trắng cũng có thể bị hiểu lầm là đầu hàng hay phản bội. Không ai nên tự đặt mình vào nguy hiểm vì dấu hiệu này.",
+  "note": "An toàn trước hết: lá cờ hay chữ trên cửa sổ cho biết bạn sống ở đâu. Ở nơi điều đó nguy hiểm, hãy chỉ giữ dấu hiệu ấy bên mình, trong túi. Điều đó cũng có giá trị như vậy. Cờ trắng cũng có thể bị hiểu lầm là đầu hàng hay phản bội. Chỉ chụp dấu hiệu, không chụp mặt, và tắt định vị của máy ảnh trước. Không ai nên tự đặt mình vào nguy hiểm vì dấu hiệu này.",
   "h_write": "Văn bản này không thuộc về ai",
   "write": "Mọi thứ ở đây đều là bản nháp. Gạch đi điều làm bạn khó chịu và thêm điều còn thiếu. Phiên bản sau sẽ có lời của bạn.",
   "btn_pad": "Cùng viết (không cần tài khoản)",

@@ -105,7 +105,7 @@ Deshalb gilt:
 
 * *Jeder Weg ist gleich viel wert.* Ein Weg kann überall beginnen, wo Menschen ihn tragen: in einem Dorf in Bihar, an einer Grenze im Kaukasus, in einer Straße in Köln.
 * *Alle Wege haben denselben Tag:* den *21. September*, den Weltfriedenstag. An diesem Tag kommen alle Wege gleichzeitig an, jeder an seinem Ort oder an einer Grenze, an der sich beide Seiten treffen.
-* *Wer keinen Weg gehen kann,* kommt an seiner eigenen Tür an: mit einem Glas Wasser im Fenster.
+* *Wer keinen Weg gehen kann,* kommt an seiner eigenen Tür an: mit der weißen Fahne im Fenster.
 * *Die Wege werden nicht von uns geplant,* sondern von den Menschen vor Ort. Civilian liefert nur Satz 1, das Zeichen und die Erfahrung aus anderen Wegen.
 
 Der folgende Weg ist *einer von vielen*. Er ist ausführlich beschrieben, weil hier die Idee entstanden ist, nicht weil er wichtiger wäre.
@@ -246,7 +246,7 @@ Diese Wege sind *gleichwertig* mit dem Weg Berlin–Levante. Sie verbinden ander
 |===
 | Wann | Was
 | bis Sep 2027 | Umsetzungsplan Phase 0–3 (siehe link:konzept.adoc[Konzept]). Gastgeber für die ersten Wege suchen, zum Beispiel mit Etappe 1–2 in Deutschland und Polen.
-| 21.09.2027 | Erster gemeinsamer Tag: Wege beginnen überall gleichzeitig (auch Berlin), weltweiter „Schritt vor die Tür“ und Glas Wasser im Fenster
+| 21.09.2027 | Erster gemeinsamer Tag: Wege beginnen überall gleichzeitig (auch Berlin), weltweiter „Schritt vor die Tür“ und weiße Fahne im Fenster
 | Okt 2027 – Sep 2028 | Die Wege laufen als Staffeln weiter. Jede Etappe wird dokumentiert, und die Bücher werden dicker.
 | 21.09.2028 | Zweiter gemeinsamer Tag: Alle Wege kommen gleichzeitig an, jeder an seinem Ort oder an einer Grenze, an der sich beide Seiten treffen
 |===

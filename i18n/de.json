@@ -26,12 +26,12 @@
   "notsay": "Wir sagen nicht, wer recht hat, und nicht, dass alle gleich schuld sind. Wir verlangen von niemandem, sich nicht zu wehren. Wir sagen nur: Die Kinder auf beiden Seiten haben dieselbe Angst, und die Menschen ohne Waffen haben diesen Krieg nicht gewollt.",
   "h_do": "Was du tun kannst",
   "steps": [
-    "<strong>Still:</strong> Stell ein Glas Wasser ins Fenster. Oder trag das Wort {word} auf einem Zettel bei dir. Das verstehen alle, und niemand kann es verbieten.",
-    "<strong>Sichtbar:</strong> Schreib das Wort mit der Hand ins Fenster oder mit Kreide vor deine Tür, heute schon und am 21. September, dem Weltfriedenstag. Oder häng die weiße Fahne aus dem Fenster, ein weißes Tuch genügt. Sie heißt hier nicht Aufgeben, sondern: Hier wohnen Menschen, die nicht kämpfen. Nur dort, wo es sicher ist.",
-    "<strong>Zeig es:</strong> Fotografier das Wort und teile es mit {tag}. Ohne Gesicht, ohne Ort.",
-    "<strong>Sei eine offene Tür</strong> oder geh ein Stück des Weges: Teestube, Café, Küche, Gemeindehaus oder Gebetshaus. Ein Glas Wasser für die, die vorbeikommen."
+    "<strong>Die weiße Fahne:</strong> Häng ein weißes Tuch aus dem Fenster. Es heißt hier nicht Aufgeben, sondern: Hier wohnen Menschen, die nicht kämpfen. Oder schreib das Wort {word} ins Fenster oder mit Kreide vor deine Tür. Heute schon und am 21. September, dem Weltfriedenstag. Nur dort, wo es sicher ist.",
+    "<strong>Still:</strong> Wo das gefährlich ist, trag ein weißes Taschentuch bei dir oder das Wort {word} auf einem Zettel. Das kann niemand verbieten.",
+    "<strong>Zeig es:</strong> Fotografier die Fahne oder das Wort und teile es mit {tag}. Ohne Gesicht, ohne Ort.",
+    "<strong>Sei eine offene Tür</strong> oder geh ein Stück des Weges: Teestube, Café, Küche, Gemeindehaus oder Gebetshaus. Ein Stuhl und ein offenes Ohr für die, die vorbeikommen."
   ],
-  "note": "Sicherheit zuerst: Ein Wort im Fenster oder vor der Tür zeigt, wo du wohnst. Wo das gefährlich ist, trag das Wort nur bei dir, als Zettel in der Tasche. Das zählt genauso. Fotos nur vom Wort, ohne Gesicht, und vorher den Standort der Kamera ausschalten. Auch die weiße Fahne kann als Aufgeben oder als Verrat missverstanden werden. Niemand soll sich für dieses Zeichen in Gefahr bringen.",
+  "note": "Sicherheit zuerst: Eine Fahne oder ein Wort im Fenster zeigt, wo du wohnst. Wo das gefährlich ist, trag das Zeichen nur bei dir, in der Tasche. Das zählt genauso. Auch die weiße Fahne kann als Aufgeben oder als Verrat missverstanden werden. Fotos nur vom Zeichen, ohne Gesicht, und vorher den Standort der Kamera ausschalten. Niemand soll sich für dieses Zeichen in Gefahr bringen.",
   "h_write": "Dieser Text gehört niemandem",
   "write": "Alles hier ist ein Entwurf. Streich, was dich stört, und ergänze, was fehlt. Die nächste Fassung enthält deine Worte.",
   "btn_pad": "Mitschreiben (ohne Konto)",

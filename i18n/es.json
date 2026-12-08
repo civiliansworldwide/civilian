@@ -26,12 +26,12 @@
   "notsay": "No decimos quién tiene razón ni que todos sean igual de culpables. No pedimos a nadie que no se defienda. Solo decimos: los niños de ambos lados sienten el mismo miedo, y la gente sin armas no quiso esta guerra.",
   "h_do": "Lo que puedes hacer",
   "steps": [
-    "<strong>En silencio:</strong> pon un vaso de agua en tu ventana. O lleva la palabra {word} en un papel. Todo el mundo lo entiende y nadie puede prohibirlo.",
-    "<strong>A la vista:</strong> escribe la palabra a mano en tu ventana o con tiza ante tu puerta, hoy mismo y el 21 de septiembre, Día Internacional de la Paz. O cuelga un paño blanco de tu ventana: aquí la bandera blanca no significa rendirse, sino: aquí vive gente que no lucha. Solo donde sea seguro.",
-    "<strong>Muéstralo:</strong> haz una foto de la palabra y compártela con {tag}. Sin cara, sin ubicación.",
-    "<strong>Sé una puerta abierta</strong> o camina un trecho: una tetería, un café, una cocina, un local vecinal o una casa de oración. Un vaso de agua para quien pase."
+    "<strong>La bandera blanca:</strong> cuelga un paño blanco de tu ventana. Aquí no significa rendirse, sino: aquí vive gente que no lucha. O escribe la palabra {word} en tu ventana o con tiza ante tu puerta. Hoy mismo y el 21 de septiembre, Día Internacional de la Paz. Solo donde sea seguro.",
+    "<strong>En silencio:</strong> donde eso sea peligroso, lleva un pañuelo blanco o la palabra {word} en un papel. Nadie puede prohibirlo.",
+    "<strong>Muéstralo:</strong> haz una foto de la bandera o de la palabra y compártela con {tag}. Sin cara, sin ubicación.",
+    "<strong>Sé una puerta abierta</strong> o camina un trecho: una tetería, un café, una cocina, un local vecinal o una casa de oración. Una silla y un oído atento para quien pase."
   ],
-  "note": "La seguridad, lo primero: una palabra en tu ventana o ante tu puerta muestra dónde vives. Donde eso sea peligroso, lleva la palabra solo contigo, en un papel en el bolsillo. Cuenta igual. Fotos solo de la palabra, sin cara, y desactiva antes la ubicación de la cámara. También un paño blanco puede malinterpretarse como rendición o traición. Nadie debe ponerse en peligro por este signo.",
+  "note": "La seguridad, lo primero: una bandera o una palabra en tu ventana muestra dónde vives. Donde eso sea peligroso, lleva la señal solo contigo, en el bolsillo. Cuenta igual. También una bandera blanca puede malinterpretarse como rendición o traición. Fotos solo de la señal, sin cara, y desactiva antes la ubicación de la cámara. Nadie debe ponerse en peligro por este signo.",
   "h_write": "Este texto no es de nadie",
   "write": "Todo aquí es un borrador. Tacha lo que te moleste y añade lo que falte. La próxima versión llevará tus palabras.",
   "btn_pad": "Escribir con nosotros (sin cuenta)",
