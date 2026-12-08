@@ -50,6 +50,9 @@
   .claim { font-size: 8pt; font-style: italic; color: #333; }
   .mark { position: absolute; top: 7mm; right: 11mm; padding: .4mm 2.4mm; border: .5mm solid #111;
     font: 700 11pt "DejaVu Sans", sans-serif; letter-spacing: .22em; transform: rotate(-2deg); }
+  .date { position: absolute; top: 14.5mm; right: 11mm; text-align: center; width: 30mm;
+    font: 7pt/1.25 "DejaVu Sans", sans-serif; color: #333; }
+  .date strong { font-size: 9.5pt; color: #111; }
   .foot .cta .lead { font-size: 10pt; margin-bottom: 1.2mm; }
   .impressum { font: 6pt "DejaVu Sans", sans-serif; color: #777; margin-top: 1mm; display: flex; align-items: flex-end; gap: 1.5mm; }
   .impressum .fill { flex: 1; height: 5mm; border-bottom: .25mm solid #999; }
@@ -65,6 +68,7 @@
 <template id="zettel">
   <section class="a5">
     <div class="mark">ZIVIL</div>
+    <div class="date">zum ersten Mal<br><strong>24. Dezember</strong></div>
     <div class="meta">Fassung 0.3 · 08.12.2026 · Entwurf zum Weiterschreiben</div>
     <h1>Wir sind nur zivil.</h1>
     <div class="sub">Und vielleicht reicht das.</div>
@@ -87,7 +91,7 @@
 
     <h2>Was du tun kannst</h2>
     <ul>
-      <li><strong>Die weiße Fahne:</strong> ein weißes Tuch aus dem Fenster. Sie heißt: Hier wohnen Menschen, die nicht kämpfen. Oder ZIVIL ins Fenster oder mit Kreide vor die Tür. Nur, wo es sicher ist.</li>
+      <li><strong>Die weiße Fahne, zum ersten Mal am 24. Dezember:</strong> ein weißes Tuch aus dem Fenster. Sie heißt: Hier wohnen Menschen, die nicht kämpfen. Oder ZIVIL ins Fenster oder mit Kreide vor die Tür. Nur, wo es sicher ist.</li>
       <li><strong>Still:</strong> Wo das gefährlich ist, ein weißes Taschentuch oder das Wort ZIVIL als Zettel in der Tasche.</li>
       <li><strong>Zeig es:</strong> ein Foto von Fahne oder Wort mit #IchBinZivil. Ohne Gesicht, ohne Ort.</li>
       <li><strong>Sei eine offene Tür:</strong> ein Stuhl und ein offenes Ohr für die, die vorbeikommen.</li>

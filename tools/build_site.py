@@ -90,7 +90,7 @@ def langbar(langs, current, prefix):
 def share(d, code):
     """Weitersagen: Teilen-Menü des Handys, sonst WhatsApp, Telegram, E-Mail. Reine Links, kein Tracking."""
     url = f"{BASE_URL}{code}/"
-    msg = f'{d["charter"][0]} {d["tag"]}'
+    msg = f'{d["first"]} {d["charter"][0]} {d["tag"]}'
     q = lambda t: quote(t, safe="")
     links = (f'<a href="https://wa.me/?text={q(msg + " " + url)}">WhatsApp</a> · '
              f'<a href="https://t.me/share/url?url={q(url)}&amp;text={q(msg)}">Telegram</a> · '
@@ -131,6 +131,7 @@ def page(langs, code):
   <p class="sub">{e(d['sub'])}</p>
 
   <div class="act">
+    <p class="first">{e(d['first'])}</p>
     <p>{fill(d['steps'][0])}</p>
     <div class="btns"><a class="btn main" href="../mitschreiben/">{e(d['btn_pad'])}</a>{sbtn}</div>
     {slinks}
@@ -307,6 +308,7 @@ button.btn { background: none; cursor: pointer; font-family: system-ui, "DejaVu 
 .act { margin: 0 0 2.2rem; padding: 1rem 1.1rem; border: 2px solid var(--accent); border-radius: 4px;
   background: color-mix(in srgb, var(--accent) 6%, transparent); }
 .act p { margin: 0 0 .8rem; }
+.act .first { font-weight: 700; font-size: 1.12rem; line-height: 1.4; }
 .via { font: .8rem system-ui, sans-serif; color: var(--soft); margin: .6rem 0 0; }
 .via a { color: var(--soft); }
 .tag { font-family: system-ui, sans-serif; font-weight: 700; unicode-bidi: isolate; direction: ltr; }

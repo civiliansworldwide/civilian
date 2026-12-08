@@ -62,6 +62,7 @@ button.btn { background: none; cursor: pointer; font-family: system-ui, "DejaVu 
 .act { margin: 0 0 2.2rem; padding: 1rem 1.1rem; border: 2px solid var(--accent); border-radius: 4px;
   background: color-mix(in srgb, var(--accent) 6%, transparent); }
 .act p { margin: 0 0 .8rem; }
+.act .first { font-weight: 700; font-size: 1.12rem; line-height: 1.4; }
 .via { font: .8rem system-ui, sans-serif; color: var(--soft); margin: .6rem 0 0; }
 .via a { color: var(--soft); }
 .tag { font-family: system-ui, sans-serif; font-weight: 700; unicode-bidi: isolate; direction: ltr; }
