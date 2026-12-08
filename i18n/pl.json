@@ -27,16 +27,16 @@
   "h_do": "Co możesz zrobić",
   "steps": [
     "<strong>Po cichu:</strong> postaw szklankę wody w oknie. Albo noś przy sobie słowo {word} na kartce. Każdy to rozumie i nikt nie może tego zakazać.",
-    "<strong>Widocznie:</strong> napisz słowo odręcznie w oknie albo kredą przed drzwiami, już dziś i 21 września, w Międzynarodowy Dzień Pokoju. Tylko tam, gdzie to bezpieczne.",
+    "<strong>Widocznie:</strong> napisz słowo odręcznie w oknie albo kredą przed drzwiami, już dziś i 21 września, w Międzynarodowy Dzień Pokoju. Albo wywieś z okna białą tkaninę: biała flaga nie oznacza tu poddania się, lecz: tu mieszkają ludzie, którzy nie walczą. Tylko tam, gdzie to bezpieczne.",
     "<strong>Pokaż to:</strong> zrób zdjęcie słowa i udostępnij je z {tag}. Bez twarzy, bez miejsca.",
     "<strong>Bądź otwartymi drzwiami</strong> albo przejdź kawałek drogi: herbaciarnia, kawiarnia, kuchnia, świetlica lub dom modlitwy. Szklanka wody dla przechodzących."
   ],
-  "note": "Bezpieczeństwo przede wszystkim: słowo w oknie lub przed drzwiami pokazuje, gdzie mieszkasz. Tam, gdzie to niebezpieczne, noś słowo tylko przy sobie, na kartce w kieszeni. To liczy się tak samo. Zdjęcia tylko samego słowa, bez twarzy, a wcześniej wyłącz lokalizację aparatu. Nikt nie powinien narażać się dla tego znaku.",
+  "note": "Bezpieczeństwo przede wszystkim: słowo w oknie lub przed drzwiami pokazuje, gdzie mieszkasz. Tam, gdzie to niebezpieczne, noś słowo tylko przy sobie, na kartce w kieszeni. To liczy się tak samo. Zdjęcia tylko samego słowa, bez twarzy, a wcześniej wyłącz lokalizację aparatu. Także biała tkanina może zostać odebrana jako kapitulacja albo zdrada. Nikt nie powinien narażać się dla tego znaku.",
   "h_write": "Ten tekst nie należy do nikogo",
   "write": "Wszystko tutaj jest szkicem. Skreśl, co ci przeszkadza, i dopisz, czego brakuje. Następna wersja będzie zawierać twoje słowa.",
   "btn_pad": "Pisz z nami (bez konta)",
   "h_not": "Dla wszystkich",
-  "not": "Dla ludzi każdej wiary i bez wiary, każdego pochodzenia, w mundurze i bez munduru. Nie musisz porzucać niczego, co jest dla ciebie święte, ani przestać kochać swojego kraju. Żołnierze też byli cywilami i znów nimi będą, a ich rodziny już nimi są. Żadnej partii, żadnych pieniędzy, żadnego wroga. Nie zastępujemy żadnej organizacji, która już działa na rzecz pokoju; chcemy prowadzić do nich ludzi.",
+  "not": "Dla ludzi każdej wiary i bez wiary, każdego pochodzenia. Nie musisz porzucać niczego, co jest dla ciebie święte, ani przestać kochać swojego kraju. Żadnej partii, żadnych pieniędzy, żadnego wroga. Nie zastępujemy żadnej organizacji, która już działa na rzecz pokoju; chcemy prowadzić do nich ludzi.",
   "draft": "To tłumaczenie jest szkicem. Pomóż nam je poprawić.",
   "privacy": "Ta strona nie używa ciasteczek, nikogo nie liczy i niczego nie ładuje z obcych serwerów.",
   "languages": "Języki"

@@ -27,7 +27,7 @@ ORDER = ["de", "en", "es", "fr", "pt", "it", "ru", "uk", "pl", "el", "tr", "ar",
 # Nur für diese Sprachen gibt es schon Druckvorlagen
 PRINT = {
     "de": {"h": "Zum Drucken",
-           "items": [("../druck/zivilistenpass.html", "Zivilistenpass (A4, zum Falten)"),
+           "items": [("../druck/zivilistenpass.html", "Zivilpass (A4, zum Falten)"),
                      ("../druck/pamphlet-a4.html", "Flugblatt (A4 = 2× A5)")],
            "note": "Im Browser drucken: A4 quer, Ränder „Keine“, Skalierung 100 %. "
                    "Der Pass ist kein amtliches Dokument. Behalte deinen echten Pass."},

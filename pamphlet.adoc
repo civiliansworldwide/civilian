@@ -1,4 +1,4 @@
-= Wir sind nur Zivilisten.
+= Wir sind nur zivil.
 :lang: de
 
 // Quelltext des Flugblatts. Druckvorlage: druck/pamphlet-a4.html
@@ -12,13 +12,13 @@ Ganz gleich, wo du lebst, woran du glaubst und welches Land du liebst: Du willst
 
 _„Stell dir vor, es ist Krieg, und keiner geht hin.“_ (nach Carl Sandburg, 1936)
 
-*Wir sind Zivilisten. Wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt, und ohne uns gibt es keinen Frieden.*
+*Wir sind zivil, und wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt, und ohne uns gibt es keinen Frieden.*
 
 == Was wir glauben
 
 . Ich will keinen Krieg. Und ich glaube den Menschen auf der anderen Seite, dass sie auch keinen wollen.
 . Jedes Kind hat das Recht, ohne Angst vor Bomben aufzuwachsen, auf jeder Seite.
-. Zivilisten, egal auf welcher Seite, dürfen niemals Ziel von Gewalt sein.
+. Menschen ohne Waffen, egal auf welcher Seite, dürfen niemals Ziel von Gewalt sein.
 . Ich stelle mich gegen keinen Menschen. Ich stelle mich auf die Seite des Lebens.
 . Ich öffne meine Tür, meinen Tisch und mein Ohr für die, die unterwegs sind.
 . Ich gehe einen Schritt, so groß oder so klein, wie ich kann, und so sicher, wie ich kann.
@@ -28,9 +28,9 @@ _Wir sagen nicht, wer recht hat, und nicht, dass alle gleich schuld sind. Wir ve
 
 == Was du tun kannst
 
-* *Still:* ein Glas Wasser ins Fenster. Oder das Wort ZIVILIST als Zettel in der Tasche.
-* *Sichtbar:* das Wort ins Fenster oder mit Kreide vor die Tür. Nur, wo es sicher ist.
-* *Zeig es:* ein Foto vom Wort mit #IchBinZivilist. Ohne Gesicht, ohne Ort.
+* *Still:* ein Glas Wasser ins Fenster. Oder das Wort ZIVIL als Zettel in der Tasche.
+* *Sichtbar:* das Wort ins Fenster oder mit Kreide vor die Tür. Oder ein weißes Tuch aus dem Fenster: Hier wohnen Menschen, die nicht kämpfen. Nur, wo es sicher ist.
+* *Zeig es:* ein Foto vom Wort mit #IchBinZivil. Ohne Gesicht, ohne Ort.
 * *Sei eine offene Tür:* Teestube, Café, Küche, Gemeindehaus oder Gebetshaus. Ein Glas Wasser für die, die vorbeikommen.
 
 == Dieser Text gehört nicht mir.
@@ -42,4 +42,4 @@ Und dann gib diesen Zettel weiter.
 [.qr]
 _(QR-Code und Link)_
 
-_Für Menschen jeden Glaubens und ohne Glauben, mit und ohne Uniform. Keine Partei, kein Geld, kein Feind._
+_Für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft. Keine Partei, kein Geld, kein Feind._

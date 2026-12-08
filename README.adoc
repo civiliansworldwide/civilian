@@ -1,7 +1,7 @@
 = Civilian
 :lang: de
 
-*Wir sind nur Zivilisten. Und vielleicht reicht das.* · _We are just civilians. And maybe that is enough._
+*Wir sind nur zivil. Und vielleicht reicht das.* · _We are just civilians. And maybe that is enough._
 
 Webseite in 24 Sprachen / website in 24 languages: *https://civiliansworldwide.github.io/civilian/*
 
@@ -14,13 +14,13 @@ ____
 
 == Worum es geht
 
-Zivilisten aller Seiten geben sich zu erkennen: mit einem Glas Wasser im Fenster, mit dem Wort ZIVILIST, mit einer offenen Tür. Für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft, mit und ohne Uniform. Keine Partei, kein Geld, kein Feind.
+Menschen auf allen Seiten geben sich als zivil zu erkennen: mit einem Glas Wasser im Fenster, mit dem Wort ZIVIL, mit einem weißen Tuch, mit einer offenen Tür. Für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft. Keine Partei, kein Geld, kein Feind.
 
-_Wir sind Zivilisten. Wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt, und ohne uns gibt es keinen Frieden._
+_Wir sind zivil, und wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt, und ohne uns gibt es keinen Frieden._
 
 == What this is (English)
 
-Civilians on all sides make themselves visible: with a glass of water in the window, with the word CIVILIAN, with an open door. For people of every faith and of none, of every origin, with or without a uniform. No party, no money, no enemy.
+Civilians on all sides make themselves visible: with a glass of water in the window, with the word CIVILIAN, with a white cloth, with an open door. For people of every faith and of none, of every origin. No party, no money, no enemy.
 
 _We are civilians. We are the majority of humankind. Without us there is no war, and without us there is no peace._
 
@@ -30,7 +30,7 @@ Dieser Text gehört niemandem. Alles hier ist ein Entwurf. / _This text belongs 
 
 * *Übersetzungen verbessern / improve a translation:* Jede Sprache steht in einer Datei `i18n/<code>.json`. Alle Übersetzungen außer Deutsch sind Entwürfe. Korrekturen von Muttersprachlern sind das Wertvollste, was du beitragen kannst. / _Every language lives in one file, `i18n/<code>.json`. All translations except German are drafts; corrections by native speakers are the most valuable contribution._
 * *Neue Sprache / new language:* eine bestehende Datei kopieren, übersetzen, als Pull Request oder Issue schicken. / _copy an existing file, translate it, send it as a pull request or issue._
-* *Mitschreiben ohne Konto / write along without an account:* Link auf der Webseite.
+* *Mitschreiben ohne Konto / write along without an account:* Link auf der Webseite. Jede Fassung des Flugblatts hat ihr eigenes Pad, ältere Pads sind eingefroren. / _Link on the website. Every version of the leaflet has its own pad; older pads are frozen._
 * *Kontakt / contact:* civilian6 [at] proton.me
 
 == Inhalt des Repos
@@ -44,7 +44,7 @@ Dieser Text gehört niemandem. Alles hier ist ein Entwurf. / _This text belongs 
 | link:ansprache.adoc[ansprache.adoc] | wie man Menschen gewinnt (Schneeball statt Spam), mit Vorlagen
 | link:pamphlet.adoc[pamphlet.adoc] | Text des Flugblatts (Fassung 0.2)
 | `druck/pamphlet-a4.html` | Flugblatt: A4 quer = 2× A5 zum Durchschneiden
-| `druck/zivilistenpass.html` | Zivilistenpass: A4, gefaltet zu einem Heft mit 8 Seiten A7
+| `druck/zivilistenpass.html` | Zivilpass: A4, gefaltet zu einem Heft mit 8 Seiten A7
 | `druck/qr.sh <URL>` | erzeugt den QR-Code `druck/qr.svg`
 | `tools/reisewarnungen.py` | gleicht die Wege mit den Reisewarnungen des Auswärtigen Amts ab und erzeugt `lage-aa.adoc`
 | link:civilian.adoc[civilian.adoc] | der Ausgangstext („deep night thought“)

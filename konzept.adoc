@@ -11,9 +11,9 @@ Grundlage: link:civilian.adoc[civilian.adoc] („deep night thought“)
 
 == Der Gedanke in einem Satz
 
-Wenn Regierungen und Armeen keinen Frieden schaffen, dann zeigen ihn die Menschen ohne Uniform: Sie gehen los, jeder von dort, wo er lebt, ohne Fahne, ohne Feind, ohne Seite.
+Wenn Regierungen und Armeen keinen Frieden schaffen, dann zeigen ihn die Menschen ohne Waffen: Sie gehen los, alle von dort, wo sie leben, ohne Fahne gegen andere, ohne Feind, ohne Seite.
 
-== Leitprinzip: Was fast jeder unterschreiben kann
+== Leitprinzip: Was fast alle unterschreiben können
 
 Damit die Mehrheit der Menschen zustimmen kann, ohne lange nachzudenken, gilt eine strenge Regel:
 
@@ -23,19 +23,19 @@ Damit die Mehrheit der Menschen zustimmen kann, ohne lange nachzudenken, gilt ei
 
 Es gibt keine Schuldzuweisung, keine Partei, keinen Staat als Feindbild und keine Einzelforderung an eine bestimmte Regierung. Keine Religion und keine Nation wird *gegen* andere gestellt. Alles, was Lager bildet, bleibt draußen.
 
-*Aber niemand muss etwas ablegen:* Civilian ist für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft, mit und ohne Uniform. Wer sein Land liebt, darf es weiter lieben. Soldaten waren Zivilisten und werden es wieder sein, ihre Familien sind es schon jetzt.
+*Aber niemand muss etwas ablegen:* Civilian ist für Menschen jeden Glaubens und ohne Glauben, jeder Herkunft. Wer das eigene Land liebt, darf es weiter lieben.
 ====
 
 Was übrig bleibt, ist der kleinste gemeinsame Nenner der Menschheit. Er ist kleiner, als man denkt, aber er ist riesig in seiner Reichweite.
 
-== Die Charta der Zivilisten
+== Die zivile Charta
 
 Sieben Sätze, kurz genug für eine Postkarte.
 
 [.lead]
 . Ich will keinen Krieg. Und ich glaube den Menschen auf der anderen Seite, dass sie auch keinen wollen.
 . Jedes Kind hat das Recht, ohne Angst vor Bomben aufzuwachsen, auf jeder Seite.
-. Zivilisten, egal auf welcher Seite, dürfen niemals Ziel von Gewalt sein.
+. Menschen ohne Waffen, egal auf welcher Seite, dürfen niemals Ziel von Gewalt sein.
 . Ich stelle mich gegen keinen Menschen. Ich stelle mich auf die Seite des Lebens.
 . Ich öffne meine Tür, meinen Tisch und mein Ohr für die, die unterwegs sind.
 . Ich gehe einen Schritt, so groß oder so klein, wie ich kann, und so sicher, wie ich kann.
@@ -52,7 +52,7 @@ ____
 
 Der Satz wird oft Brecht zugeschrieben, stammt aber von Sandburg und wurde um 1981 zum Leitspruch der deutschen Friedensbewegung. Civilian benutzt ihn als Gedanken, *nicht als Aufforderung*: Wer angegriffen wird, darf sich wehren. Gemeint ist, dass Kriege nur stattfinden, weil Menschen sie tragen, und dass die Mehrheit der Menschen sie nicht will.
 
-Wir sind Zivilisten. Wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt, und ohne uns gibt es keinen Frieden.
+Wir sind zivil, und wir sind die Mehrheit der Menschheit. Ohne uns findet kein Krieg statt, und ohne uns gibt es keinen Frieden.
 
 .English version
 [%collapsible]
@@ -136,6 +136,39 @@ Die Idee ist nicht neu. Das ist eine gute Nachricht, denn es gibt Erfahrungen, a
 
 Weitere historische Bezugspunkte sind Gandhis Salzmarsch (1930), auf den der Ausgangstext selbst verweist, und der Jakobsweg als Modell eines Weges, der aus vielen Richtungen kommt.
 
+== Woher wir denken
+
+_Entwurf, 28.11.2026_
+
+Civilian beruft sich auf keine Lehre und auf keinen Meister. Zwei Erfahrungen aus der Geschichte erklären aber gut, warum Civilian so gebaut ist, wie es gebaut ist.
+
+=== Platon nach Syrakus: nicht die Mächtigen bekehren, sondern die vielen
+
+Platon reiste dreimal nach Syrakus auf Sizilien, um einen Tyrannen zu einem gerechten Herrscher zu erziehen. Es misslang jedes Mal. Nach der ersten Reise (um 388 v. Chr.) soll er sogar als Sklave verkauft und erst von einem Freund freigekauft worden sein; diese Geschichte erzählen allerdings erst spätere Quellen. Auf der dritten Reise (361 v. Chr.) saß er faktisch fest, bis ihn Freunde aus Tarent herausholten.
+
+Was er danach tat, ist die eigentliche Lehre. Schon nach der ersten Reise gründete er in Athen die *Akademie*, eine Schule, die über Jahrhunderte weiterwirkte. Im sogenannten Siebten Brief, dessen Echtheit umstritten ist, zieht er die Bilanz: Man soll nur dort raten, wo man gehört werden will, und man darf gegen die eigene Stadt keine Gewalt anwenden, auch nicht für eine gute Sache. Sein Freund Dion versuchte es später doch mit Waffen, stürzte den Tyrannen und wurde wenige Jahre danach ermordet.
+
+*Für Civilian heißt das:* Wir versuchen nicht, Regierungen umzustimmen. Wir wenden uns an die vielen Menschen, die selbst entscheiden, ob sie mitgehen. Und wir setzen keinen Zwang und keine Gewalt ein, auch nicht für den Frieden.
+
+=== Gandhi und das Salz: ein Zeichen, das alle tragen können
+
+Im britisch beherrschten Indien war Salz besteuert, ein Gut, das jeder Mensch braucht, ob arm oder reich, Hindu oder Muslim. Gandhi kündigte seinen Marsch vorher offen an, sogar in einem Brief an den Vizekönig. Am 12. März 1930 brach er mit 78 Begleitern auf und ging in 24 Tagen rund 385 km an die Küste nach Dandi. Unterwegs schlossen sich Tausende an. Am 6. April hob er am Strand eine Handvoll Salz auf.
+
+Die Geste war winzig, aber alle konnten sie nachmachen. Im ganzen Land gewannen Menschen selbst Salz. Bei den Salzwerken von Dharasana ließen sich Freiwillige von der Polizei niederschlagen, ohne zurückzuschlagen, und Reporter berichteten davon in die ganze Welt. Ein Jahr später verhandelte der Vizekönig mit Gandhi auf Augenhöhe.
+
+*Für Civilian heißt das:*
+
+* *Ein alltägliches Zeichen:* Was beim Salzmarsch das Salz war, ist bei uns das Glas Wasser. Alle haben es, niemand muss etwas kaufen, und es gehört keiner Seite.
+* *Gehen als Botschaft:* Ein langsamer, öffentlicher Weg, zu dem alle dazustoßen können, wirkt stärker als eine Kundgebung an einem Ort.
+* *Offen statt heimlich:* Gandhi sagte vorher, was er tun würde. Auch Civilian kündigt alles öffentlich an.
+* *Gegen kein Volk:* Gandhi richtete sich gegen ein Unrecht, nicht gegen die Briten als Menschen. Das ist unsere Grundregel: nichts gegen jemanden.
+
+Ein Unterschied muss klar bleiben: Gandhi brach bewusst ein Gesetz und nahm die Strafe auf sich. Civilian ist ein legaler, offener Aufruf. Vom Salzmarsch übernehmen wir die Form, also das gemeinsame Zeichen, das Gehen und die Gewaltlosigkeit, nicht den Gesetzesbruch.
+
+=== Offen
+
+Weitere Stimmen könnten dazukommen, etwa Kants _Zum ewigen Frieden_ (1795) oder Bertha von Suttners _Die Waffen nieder!_ (1889). Wichtig ist, dass dieser Abschnitt kurz bleibt und niemanden ausschließt: Civilian braucht keine Philosophie, um mitzumachen.
+
 == Das Modell: Wie Civilian funktioniert
 
 === Drei Stufen der Teilnahme
@@ -175,13 +208,13 @@ Der schönste Teil des Ausgangstextes: _„if there's still any bars open along 
 * Nach dem Vorbild von Satish Kumar: *Wer geht, trägt kein Geld bei sich.* Die Gastgeber sind genauso Teil der Bewegung wie die Gehenden.
 * Es geht nicht um Askese. Lachen, Musik und Essen gehören dazu. Der Marsch zeigt, wofür man ihn geht.
 
-== Sich als Zivilist zu erkennen geben
+== Sich als zivil zu erkennen geben
 
-Unterschreiben allein reicht nicht. Civilian wird erst wirklich, wenn Menschen *sichtbar* werden: für Nachbarn, auf der Straße und online. Jeder soll sehen, dass er nicht allein ist. Das ist der Kern der kritischen Masse, denn Menschen machen mit, wenn sie sehen, dass andere mitmachen.
+Unterschreiben allein reicht nicht. Civilian wird erst wirklich, wenn Menschen *sichtbar* werden: für Nachbarn, auf der Straße und online. Alle sollen sehen, dass sie nicht allein sind. Das ist der Kern der kritischen Masse, denn Menschen machen mit, wenn sie sehen, dass andere mitmachen.
 
 === Das Zeichen: das Wort selbst
 
-Es gibt zwei Zeichen: ein stilles, das jeder versteht, und ein sichtbares, das spricht.
+Es gibt drei Zeichen: ein stilles, das alle verstehen, ein sichtbares, das spricht, und ein altes, das man von Weitem sieht.
 
 === Das stille Zeichen: ein Glas Wasser
 
@@ -189,11 +222,20 @@ Es gibt zwei Zeichen: ein stilles, das jeder versteht, und ein sichtbares, das s
 
 === Das sichtbare Zeichen: das Wort
 
-Das sichtbare Erkennungszeichen ist *kein Logo, sondern das Wort*, handgeschrieben in der eigenen Sprache: *ZIVILIST*, *CIVILIAN* und so weiter. Die Übersetzungen kommen von den Menschen, die online mitschreiben.
+Das sichtbare Erkennungszeichen ist *kein Logo, sondern das Wort*, handgeschrieben in der eigenen Sprache: *ZIVIL*, *CIVILIAN* und so weiter. Auf Deutsch heißt es bewusst ZIVIL und nicht ZIVILIST: Das Wort gilt für alle Menschen, ohne Endung und ohne Sternchen. Die Übersetzungen kommen von den Menschen, die online mitschreiben.
 
-* Jeder kann es mit Stift, Kreide oder Pinsel selbst machen. Es kostet nichts.
+* Alle können es mit Stift, Kreide oder Pinsel selbst machen. Es kostet nichts.
 * Es gehört niemandem und lässt sich von keiner Partei und keiner Marke vereinnahmen.
 * Es funktioniert in jeder Sprache und in jeder Schrift.
+
+=== Das alte Zeichen: ein weißes Tuch
+
+*Ein weißes Tuch aus dem Fenster*, die weiße Fahne. Sie ist vermutlich das älteste Friedenszeichen überhaupt, wird in jeder Sprache verstanden, und fast jeder Haushalt hat ein weißes Laken. Sie gehört keiner Nation, und sie passt zu unserem Grundsatz: keine Fahne *gegen* andere.
+
+Bei Civilian heißt sie *nicht* „Wir geben auf“, sondern: *Hier wohnen Menschen, die nicht kämpfen.* Das muss auf Flugblatt und Webseite immer dabeistehen, denn die weiße Fahne hat zwei Schattenseiten:
+
+* *Sie wird als Kapitulation gelesen.* Das beißt sich mit unserem Satz „Wir verlangen von niemandem, sich nicht zu wehren“. Darum erklären wir sie jedes Mal.
+* *Sie kann gefährlich sein.* 1945 wurden in Deutschland Menschen erschossen, weil sie weiße Laken aus dem Fenster hängten. Wo eine Armee sie als Verrat versteht, gilt dasselbe wie für das Wort im Fenster: nur dort, wo es sicher ist, sonst das Glas Wasser oder der Zettel in der Tasche.
 
 Was wir bewusst *nicht* verwenden:
 
@@ -208,8 +250,8 @@ Von ganz privat bis ganz öffentlich. Jeder wählt seine Stufe selbst.
 [cols="1,3,1,2",options="header"]
 |===
 | Stufe | Was man tut | Kosten | Wer es sieht
-| 1 | *Still:* ein Glas Wasser ins Fenster, oder Zivilistenpass bzw. Zettel mit dem Wort in der Tasche | 0 € | man selbst
-| 2 | Das Wort ins Fenster hängen, *nur wo es sicher ist* | 0 € | Nachbarn
+| 1 | *Still:* ein Glas Wasser ins Fenster, oder Zivilpass bzw. Zettel mit dem Wort in der Tasche | 0 € | man selbst
+| 2 | Das Wort oder ein *weißes Tuch* ins Fenster hängen, *nur wo es sicher ist* | 0 € | Nachbarn
 | 3 | Am 21. September das Wort mit *Kreide* vor die eigene Haustür schreiben | 1 € | die Straße
 | 4 | *Zeig es:* das Kreidewort vor der Tür oder das Wort im Fenster fotografieren und online teilen | 0 € | die Welt
 | 5 | Eine *Etappe* der Staffel gehen oder eine *offene Tür* sein | Zeit | alle unterwegs
@@ -217,7 +259,7 @@ Von ganz privat bis ganz öffentlich. Jeder wählt seine Stufe selbst.
 
 Das Foto zeigt nur das Wort: *kein Gesicht, kein Name*. Damit können auch Menschen mitmachen, für die Sichtbarkeit gefährlich ist.
 
-=== Der Zivilistenpass
+=== Der Zivilpass
 
 Das Flugblatt ist selbst der Pass, ein A5-Blatt, gefaltet zu einem kleinen Heft.
 
@@ -225,7 +267,7 @@ Das Flugblatt ist selbst der Pass, ein A5-Blatt, gefaltet zu einem kleinen Heft.
 * *Stempelfelder:* Offene Türen wie Teestuben, Cafés, Gemeindehäuser oder Gebetshäuser stempeln oder unterschreiben den Pass, nach dem Vorbild des Pilgerpasses (Credencial) auf dem Jakobsweg.
 * *Rückseite:* Satz 1 der Charta in den Sprachen „der anderen Seite“. Der Pass ist dazu da, weiterzuwandern.
 * *QR-Code:* Er führt zum Mitschreiben am Text und zum Teilen des eigenen Fotos.
-* *Ehrlich gekennzeichnet:* „Kein amtliches Dokument. Behalte deinen echten Pass.“ Wir schmeißen unsere Pässe nicht weg, denn für Geflüchtete sind sie überlebenswichtig. Wir legen nur einen dazu, der unter Zivilisten gilt.
+* *Ehrlich gekennzeichnet:* „Kein amtliches Dokument. Behalte deinen echten Pass.“ Wir schmeißen unsere Pässe nicht weg, denn für Geflüchtete sind sie überlebenswichtig. Wir legen nur einen dazu, der unter Menschen gilt.
 
 Vorbild ist Garry Davis, der 1948 seinen US-Pass abgab und sich zum Weltbürger erklärte. Sein symbolischer „Weltpass“ wurde je nach Quelle 750.000- bis 950.000-mal ausgestellt.
 
@@ -277,7 +319,7 @@ Der Plan beginnt bewusst mit *einer einzigen Person in einer einzigen Stadt*. Je
 
 | 0 – Grundlagen
 | Dez 2026
-| Name, Zeichen und Text der Fassung 1.0 festlegen. Zivilistenpass gestalten. Webseite (GitHub Pages) mit Text, Mitschreib-Pad und Foto-Anleitung aufsetzen. Hashtag prüfen. Impressum eintragen.
+| Name, Zeichen und Text der Fassung 1.0 festlegen. Zivilpass gestalten. Webseite (GitHub Pages) mit Text, Mitschreib-Pad und Foto-Anleitung aufsetzen. Hashtag prüfen. Impressum eintragen.
 | Webseite online, QR-Code funktioniert. Kosten: 0 €
 
 | 1 – Eine Stadt
@@ -311,7 +353,11 @@ Der Plan beginnt bewusst mit *einer einzigen Person in einer einzigen Stadt*. Je
 
 * *GitHub Pages* trägt die Webseite: statisch, kostenlos und dauerhaft unter einer festen Adresse für den QR-Code.
 * Eine statische Seite kann aber *keine Unterschriften und Fotos speichern*. In Phase 0–1 laufen Fotos deshalb über einen Hashtag und werden von Hand gezählt. Ab Phase 2 kommt ein kleiner eigener Server dazu (etwa 5 € im Monat) mit Zähler und Karte, ohne Konten und ohne Tracking.
-* Am Text mitschreiben kann man ohne Konto in einem offenen Pad (CryptPad oder Etherpad). Gute Änderungen fließen als neue nummerierte Fassung ins Repo und in den nächsten Druck.
+* Am Text mitschreiben kann man ohne Konto in einem offenen CryptPad. *Jede Fassung bekommt ihr eigenes Pad:*
+.. Das neue Pad (etwa „Flugblatt 0.3“) startet mit dem Text der letzten Fassung und einem kurzen Hinweis, wie man mitschreibt.
+.. Die Webseite verlinkt immer nur das Pad der laufenden Fassung.
+.. Ist eine Fassung fertig, wird ihr Pad eingefroren (nur noch lesbar) und archiviert. Gute Änderungen fließen als neue nummerierte Fassung ins Repo und in den nächsten Druck.
+.. Wird ein Pad mutwillig zerstört, geht höchstens eine Fassung verloren, und der Versionsverlauf von CryptPad stellt sie meist wieder her.
 
 == Schluss
 
@@ -321,7 +367,9 @@ Das Konzept übersetzt das so: *Civilian verlangt von niemandem, ein Held zu sei
 
 == Quellen
 
-* Peace Pilgrim: https://en.wikipedia.org/wiki/Peace_Pilgrim[Wikipedia], https://www.peacepilgrim.org/ataglance[peacepilgrim.org]
+* Platon und Syrakus: https://de.wikipedia.org/wiki/Platon[Wikipedia: Platon], https://plato.stanford.edu/entries/plato/[Stanford Encyclopedia of Philosophy]
+* Salzmarsch 1930: https://de.wikipedia.org/wiki/Salzmarsch[Wikipedia], https://en.wikipedia.org/wiki/Dharasana_Satyagraha[Dharasana Satyagraha]
+* Peace Pilgrim: https://en.wikipedia.org/wiki/Peace_Pilgrim[Wikipedia],https://www.peacepilgrim.org/ataglance[peacepilgrim.org]
 * Satish Kumar: https://en.wikipedia.org/wiki/Satish_Kumar[Wikipedia], https://www.dailygood.org/story/2075/satish-kumar-pilgrim-of-peace-livia-albeck-ripka/[DailyGood]
 * Great Peace March 1986: https://en.wikipedia.org/wiki/Great_Peace_March_for_Global_Nuclear_Disarmament[Wikipedia]
 * Women Cross DMZ: https://www.aljazeera.com/news/2015/5/24/women-peace-activists-cross-north-south-korea-border[Al Jazeera], https://www.npr.org/2015/05/24/409210116/activists-cross-the-dmz-in-controversial-peace-demonstration[NPR]

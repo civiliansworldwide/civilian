@@ -27,16 +27,16 @@
   "h_do": "Neler yapabilirsin",
   "steps": [
     "<strong>Sessizce:</strong> pencerene bir bardak su koy. Ya da {word} kelimesini bir kâğıtta yanında taşı. Bunu herkes anlar ve kimse yasaklayamaz.",
-    "<strong>Görünür şekilde:</strong> kelimeyi elle pencerene yaz ya da kapının önüne tebeşirle, bugünden itibaren ve 21 Eylül Dünya Barış Günü’nde. Sadece güvenli olan yerlerde.",
+    "<strong>Görünür şekilde:</strong> kelimeyi elle pencerene yaz ya da kapının önüne tebeşirle, bugünden itibaren ve 21 Eylül Dünya Barış Günü’nde. Ya da pencerene beyaz bir bez as: Beyaz bayrak burada teslim olmak demek değil, şu demek: Burada savaşmayan insanlar yaşıyor. Sadece güvenli olan yerlerde.",
     "<strong>Göster:</strong> kelimenin fotoğrafını çek ve {tag} ile paylaş. Yüz yok, konum yok.",
     "<strong>Açık bir kapı ol</strong> ya da yolun bir kısmını yürü: bir çay evi, bir kafe, bir mutfak, bir mahalle salonu ya da bir ibadethane. Yoldan geçenlere bir bardak su."
   ],
-  "note": "Önce güvenlik: Pencerendeki ya da kapının önündeki bir kelime nerede oturduğunu gösterir. Bunun tehlikeli olduğu yerlerde kelimeyi sadece yanında taşı, cebinde bir kâğıt olarak. Bu da aynı değerdedir. Sadece kelimenin fotoğrafını çek, yüz olmadan, ve önce kameranın konum özelliğini kapat. Kimse bu işaret için kendini tehlikeye atmamalı.",
+  "note": "Önce güvenlik: Pencerendeki ya da kapının önündeki bir kelime nerede oturduğunu gösterir. Bunun tehlikeli olduğu yerlerde kelimeyi sadece yanında taşı, cebinde bir kâğıt olarak. Bu da aynı değerdedir. Sadece kelimenin fotoğrafını çek, yüz olmadan, ve önce kameranın konum özelliğini kapat. Beyaz bir bez de teslimiyet ya da ihanet olarak yanlış anlaşılabilir. Kimse bu işaret için kendini tehlikeye atmamalı.",
   "h_write": "Bu metin kimseye ait değil",
   "write": "Buradaki her şey bir taslak. Seni rahatsız edeni çiz, eksik olanı ekle. Bir sonraki sürüm senin sözlerini de içerecek.",
   "btn_pad": "Birlikte yaz (hesap gerekmez)",
   "h_not": "Herkes için",
-  "not": "Her inançtan ve inançsız insanlar için, her kökenden, üniformalı ya da üniformasız. Senin için kutsal olan hiçbir şeyden vazgeçmen ya da ülkeni sevmekten vazgeçmen gerekmiyor. Askerler de sivildi ve yeniden sivil olacaklar; aileleri ise zaten öyle. Parti yok, para yok, düşman yok. Zaten barış için çalışan hiçbir kuruluşun yerini almıyoruz; insanları onlara yönlendirmek istiyoruz.",
+  "not": "Her inançtan ve inançsız insanlar için, her kökenden. Senin için kutsal olan hiçbir şeyden vazgeçmen ya da ülkeni sevmekten vazgeçmen gerekmiyor. Parti yok, para yok, düşman yok. Zaten barış için çalışan hiçbir kuruluşun yerini almıyoruz; insanları onlara yönlendirmek istiyoruz.",
   "draft": "Bu çeviri bir taslaktır. Geliştirmemize yardım et.",
   "privacy": "Bu sayfa çerez kullanmaz, kimseyi saymaz ve başka sunuculardan hiçbir şey yüklemez.",
   "languages": "Diller"
